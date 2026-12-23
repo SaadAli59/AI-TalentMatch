@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recruiter Dashboard | AI TalentMatch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/recruiter-dashboard.css">
+</head>
+
+<body class="recruiter-dashboard">
+
+<div class="rd-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="rd-sidebar">
+
+        <a href="index.html" class="rd-logo">
+            <span class="rd-logo-icon">T</span>
+            <span>Talent<span>Match</span></span>
+        </a>
+
+        <div class="rd-menu-label">RECRUITMENT</div>
+
+        <nav class="rd-nav">
+            <a href="recruiter.html" class="rd-nav-link active">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="post-job.html" class="rd-nav-link">
+                <span>＋</span> Post a Job
+            </a>
+
+            <a href="applicants.html" class="rd-nav-link">
+                <span>▤</span> Applicants
+            </a>
+
+            <a href="company.html" class="rd-nav-link">
+                <span>▣</span> Organization Profile
+            </a>
+        </nav>
+
+        <div class="rd-sidebar-bottom">
+
+            <div class="rd-help-card">
+                <span>✦</span>
+                <h3>Build your dream team.</h3>
+                <p>Discover skilled candidates and make smarter hiring decisions.</p>
+                <a href="applicants.html">Explore applicants →</a>
+            </div>
+
+            <button id="logoutBtn" class="rd-logout">
+                ↪ Sign Out
+            </button>
+
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="rd-main">
+
+        <!-- TOPBAR -->
+        <header class="rd-topbar">
+
+            <div>
+                <span class="rd-breadcrumb">Workspace / Recruitment</span>
+                <h2>Recruiter Workspace</h2>
+            </div>
+
+            <div class="rd-user">
+                <div class="rd-avatar" id="recruiterAvatar">R</div>
+
+                <div>
+                    <strong id="recruiterName">Recruiter</strong>
+                    <span>Recruitment Manager</span>
+                </div>
+            </div>
+
+        </header>
+
+        <div class="rd-content">
+
+            <!-- EDITORIAL HERO -->
+            <section class="rd-hero">
+
+                <div class="rd-hero-left">
+
+                    <span class="rd-eyebrow">YOUR RECRUITMENT SPACE</span>
+
+                    <h1>
+                        FIND THE<br>
+                        <span>RIGHT TALENT.</span>
+                    </h1>
+
+                    <p>
+                        Great teams begin with great people.
+                        Publish opportunities, discover talent and
+                        manage your hiring journey in one place.
+                    </p>
+
+                    <a href="post-job.html" class="rd-primary-btn">
+                        + Create New Job
+                    </a>
+
+                </div>
+
+                <div class="rd-hero-right">
+
+                    <span class="rd-hero-number">AI</span>
+
+                    <div class="rd-hero-caption">
+                        <span>SMART RECRUITMENT</span>
+                        <h3>Better talent.<br>Better decisions.</h3>
+                        <p>Powered by AI resume analysis</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- OVERVIEW -->
+            <section class="rd-overview">
+
+                <div class="rd-section-title">
+                    <span class="rd-eyebrow">RECRUITMENT OVERVIEW</span>
+                    <h2>YOUR HIRING ACTIVITY<span>.</span></h2>
+                </div>
+
+                <div class="rd-stats-grid">
+
+                    <article class="rd-stat-card">
+                        <span class="rd-stat-label">POSTED JOBS</span>
+                        <div class="rd-stat-number" id="postedJobsCount">0</div>
+                        <p>Published opportunities</p>
+                        <span class="rd-stat-symbol">01</span>
+                    </article>
+
+                    <article class="rd-stat-card">
+                        <span class="rd-stat-label">TOTAL APPLICANTS</span>
+                        <div class="rd-stat-number" id="totalApplicants">0</div>
+                        <p>Received applications</p>
+                        <span class="rd-stat-symbol">02</span>
+                    </article>
+
+                    <article class="rd-stat-card">
+                        <span class="rd-stat-label">SHORTLISTED</span>
+                        <div class="rd-stat-number" id="shortlistedApplicants">0</div>
+                        <p>Potential candidates</p>
+                        <span class="rd-stat-symbol">03</span>
+                    </article>
+
+                    <article class="rd-stat-card">
+                        <span class="rd-stat-label">PENDING REVIEW</span>
+                        <div class="rd-stat-number" id="pendingApplicants">0</div>
+                        <p>Awaiting your decision</p>
+                        <span class="rd-stat-symbol">04</span>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- AI INSIGHTS -->
+            <section class="rd-ai-section">
+
+                <div class="rd-ai-left">
+                    <span class="rd-eyebrow">INTELLIGENT HIRING</span>
+
+                    <h2>LET AI HELP YOU<br>FIND YOUR NEXT STAR<span>.</span></h2>
+
+                    <p>
+                        Review candidate resumes, understand skill matches
+                        and identify promising applicants.
+                    </p>
+
+                    <a href="applicants.html" class="rd-ai-btn">
+                        Explore Candidates →
+                    </a>
+                </div>
+
+                <div class="rd-ai-graphic">
+                    <div class="rd-ai-circle">✦</div>
+                    <span>AI</span>
+                    <small>TALENT INTELLIGENCE</small>
+                </div>
+
+            </section>
+
+            <!-- JOB POSTING FORM -->
+            <section class="rd-form-section" id="createJob">
+
+                <div class="rd-section-title">
+                    <span class="rd-eyebrow">GROW YOUR TEAM</span>
+                    <h2>CREATE AN OPPORTUNITY<span>.</span></h2>
+                    <p>Publish a new position and connect with potential candidates.</p>
+                </div>
+
+                <div class="rd-form-card">
+
+                    <form id="jobForm">
+
+                        <div class="rd-form-grid">
+
+                            <div class="rd-field">
+                                <label for="jobTitle">JOB TITLE</label>
+                                <input
+                                    type="text"
+                                    id="jobTitle"
+                                    placeholder="e.g. Python Developer"
+                                    required>
+                            </div>
+
+                            <div class="rd-field">
+                                <label for="company">ORGANIZATION</label>
+                                <input
+                                    type="text"
+                                    id="company"
+                                    placeholder="Organization name"
+                                    required>
+                            </div>
+
+                            <div class="rd-field">
+                                <label for="location">LOCATION</label>
+                                <input
+                                    type="text"
+                                    id="location"
+                                    placeholder="e.g. Islamabad"
+                                    required>
+                            </div>
+
+                            <div class="rd-field">
+                                <label for="skills">REQUIRED SKILLS</label>
+                                <input
+                                    type="text"
+                                    id="skills"
+                                    placeholder="Python, SQL, FastAPI"
+                                    required>
+                            </div>
+
+                        </div>
+
+                        <div class="rd-field rd-description">
+                            <label for="description">JOB DESCRIPTION</label>
+                            <textarea
+                                id="description"
+                                rows="5"
+                                placeholder="Describe the role and its responsibilities..."
+                                required></textarea>
+                        </div>
+
+                        <div class="rd-form-bottom">
+
+                            <p id="jobMessage">
+                                Fill in the details to publish your opportunity.
+                            </p>
+
+                            <button type="submit" class="rd-publish-btn">
+                                Publish Job →
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <!-- POSTED JOBS -->
+            <section class="rd-data-section">
+
+                <div class="rd-data-heading">
+                    <div>
+                        <span class="rd-eyebrow">YOUR ORGANIZATION</span>
+                        <h2>POSTED OPPORTUNITIES<span>.</span></h2>
+                    </div>
+
+                    <a href="post-job.html">Manage All →</a>
+                </div>
+
+                <div id="postedJobs" class="rd-data-list">
+                    <p class="rd-loading">Loading your posted jobs...</p>
+                </div>
+
+            </section>
+
+            <!-- APPLICANTS -->
+            <section class="rd-data-section">
+
+                <div class="rd-data-heading">
+                    <div>
+                        <span class="rd-eyebrow">TALENT DISCOVERY</span>
+                        <h2>RECENT APPLICANTS<span>.</span></h2>
+                    </div>
+
+                    <a href="applicants.html">View All →</a>
+                </div>
+
+                <div id="applicants" class="rd-data-list">
+                    <p class="rd-loading">Loading candidate applications...</p>
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="rd-footer">
+                <strong>AI TALENTMATCH.</strong>
+                <span>Smart Recruitment. Better Hiring Decisions.</span>
+                <span>© 2026 All rights reserved.</span>
+            </footer>
+
+        </div>
+    </main>
+
+</div>
+
+<script src="../js/recruiter.js"></script>
+
+</body>
+</html>

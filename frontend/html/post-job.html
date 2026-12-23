@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Job | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="recruiter.html">Dashboard</a>
+            <a href="post-job.html" class="active">Post a Job</a>
+            <a href="applicants.html">Applicants</a>
+            <a href="company.html">Organization Profile</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-link">Logout</a>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="section-padding">
+
+        <div class="section-heading">
+            <span>RECRUITER PORTAL</span>
+            <h2>Create a Job Opportunity</h2>
+            <p>
+                Publish a new position and connect with candidates
+                who have the skills your organization needs.
+            </p>
+        </div>
+
+        <div style="max-width: 800px; margin: auto;">
+
+            <div class="feature-card">
+
+                <div style="margin-bottom: 30px;">
+                    <h2>Job Information</h2>
+                    <p style="color: #64748b; margin-top: 8px;">
+                        Complete the information below to publish your job.
+                    </p>
+                </div>
+
+                <form id="jobForm">
+
+                    <!-- Job Title -->
+                    <label for="jobTitle">Job Title</label>
+
+                    <input
+                        type="text"
+                        id="jobTitle"
+                        placeholder="Example: Python Developer"
+                        required
+                        style="
+                            width: 100%;
+                            padding: 14px;
+                            margin: 10px 0 22px;
+                            border: 1px solid #cbd5e1;
+                            border-radius: 8px;
+                        "
+                    >
+
+                    <!-- Organization -->
+                    <label for="company">Organization Name</label>
+
+                    <input
+                        type="text"
+                        id="company"
+                        placeholder="Enter organization name"
+                        required
+                        style="
+                            width: 100%;
+                            padding: 14px;
+                            margin: 10px 0 22px;
+                            border: 1px solid #cbd5e1;
+                            border-radius: 8px;
+                        "
+                    >
+
+                    <!-- Location -->
+                    <label for="location">Job Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Example: Islamabad, Pakistan"
+                        required
+                        style="
+                            width: 100%;
+                            padding: 14px;
+                            margin: 10px 0 22px;
+                            border: 1px solid #cbd5e1;
+                            border-radius: 8px;
+                        "
+                    >
+
+                    <!-- Required Skills -->
+                    <label for="skills">Required Skills</label>
+
+                    <input
+                        type="text"
+                        id="skills"
+                        placeholder="Python, SQL, FastAPI, Java"
+                        required
+                        style="
+                            width: 100%;
+                            padding: 14px;
+                            margin: 10px 0 22px;
+                            border: 1px solid #cbd5e1;
+                            border-radius: 8px;
+                        "
+                    >
+
+                    <p style="
+                        font-size: 13px;
+                        color: #64748b;
+                        margin-top: -15px;
+                        margin-bottom: 22px;
+                    ">
+                        Separate each required skill with a comma.
+                    </p>
+
+                    <!-- Description -->
+                    <label for="description">Job Description</label>
+
+                    <textarea
+                        id="description"
+                        rows="6"
+                        placeholder="Describe the responsibilities, requirements, and expectations for this position..."
+                        required
+                        style="
+                            width: 100%;
+                            padding: 14px;
+                            margin: 10px 0 25px;
+                            border: 1px solid #cbd5e1;
+                            border-radius: 8px;
+                            resize: vertical;
+                        "
+                    ></textarea>
+
+                    <!-- Publish Button -->
+                    <button type="submit" class="btn btn-primary">
+                        Publish Job Opportunity
+                    </button>
+
+                    <p id="jobMessage" style="margin-top: 18px;"></p>
+
+                </form>
+
+            </div>
+
+            <!-- Helpful Information -->
+            <div style="
+                background: #eff6ff;
+                padding: 22px;
+                border-radius: 12px;
+                margin-top: 25px;
+            ">
+
+                <h3 style="color: #1e40af;">
+                    💡 Tips for a Better Job Post
+                </h3>
+
+                <ul style="
+                    color: #475569;
+                    padding-left: 22px;
+                    margin-top: 12px;
+                    line-height: 1.9;
+                ">
+                    <li>Use a clear and specific job title.</li>
+                    <li>List the technical skills you actually need.</li>
+                    <li>Explain the main job responsibilities.</li>
+                    <li>Provide an accurate job location.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>AI TalentMatch</h3>
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="../js/post-job.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="candidate.html">Dashboard</a>
+            <a href="profile.html" class="active">My Profile</a>
+            <a href="resume.html">My Resume</a>
+            <a href="aplication.html">Applications</a>
+            <a href="jobs.html">Browse Jobs</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Logout</a>
+        </div>
+
+    </header>
+
+    <!-- Profile Section -->
+    <main class="section-padding">
+
+        <div class="section-heading">
+
+            <span>CANDIDATE ACCOUNT</span>
+
+            <h2>Manage Your Profile</h2>
+
+            <p>
+                Keep your information updated to help recruiters
+                understand your education and professional skills.
+            </p>
+
+        </div>
+
+        <!-- Profile Form -->
+        <section class="feature-card" style="max-width: 700px; margin: auto;">
+
+            <h2 style="margin-bottom: 8px;">Personal Information</h2>
+
+            <p style="color: #64748b; margin-bottom: 25px;">
+                Enter your details below.
+            </p>
+
+            <form id="profileForm">
+
+                <label for="fullName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                    style="width: 100%; padding: 13px; margin: 8px 0 20px; border: 1px solid #cbd5e1; border-radius: 7px;"
+                >
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    required
+                    style="width: 100%; padding: 13px; margin: 8px 0 20px; border: 1px solid #cbd5e1; border-radius: 7px;"
+                >
+
+                <label for="education">Education</label>
+
+                <input
+                    type="text"
+                    id="education"
+                    placeholder="Example: BS Artificial Intelligence"
+                    style="width: 100%; padding: 13px; margin: 8px 0 20px; border: 1px solid #cbd5e1; border-radius: 7px;"
+                >
+
+                <label for="skills">Your Skills</label>
+
+                <textarea
+                    id="skills"
+                    rows="5"
+                    placeholder="Example: Python, Java, SQL, Machine Learning"
+                    style="width: 100%; padding: 13px; margin: 8px 0 20px; border: 1px solid #cbd5e1; border-radius: 7px; resize: vertical;"
+                ></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Save Profile
+                </button>
+
+                <p id="profileMessage" style="margin-top: 15px;"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>AI TalentMatch</h3>
+
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="candidate.html">Dashboard</a>
+            <a href="jobs.html">Browse Jobs</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="../js/profile.js"></script>
+
+</body>
+</html>

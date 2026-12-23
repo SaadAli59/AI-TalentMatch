@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Applicants | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="recruiter.html">Dashboard</a>
+            <a href="post-job.html">Post a Job</a>
+            <a href="applicants.html" class="active">Applicants</a>
+            <a href="company.html">Organization Profile</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-link">Logout</a>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="section-padding">
+
+        <div class="section-heading">
+            <span>RECRUITER PORTAL</span>
+            <h2>Manage Your Applicants</h2>
+            <p>
+                Review candidate applications, evaluate their skills,
+                and manage recruitment decisions.
+            </p>
+        </div>
+
+        <div style="max-width: 1100px; margin: auto;">
+
+            <!-- Information Card -->
+            <div class="feature-card" style="margin-bottom: 30px;">
+
+                <h2>Candidate Applications</h2>
+
+                <p style="color: #64748b; margin-top: 10px;">
+                    Review the candidates who have applied for
+                    your published job opportunities.
+                </p>
+
+                <div style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 15px;
+                    margin-top: 20px;
+                ">
+
+                    <div style="
+                        flex: 1;
+                        min-width: 180px;
+                        padding: 18px;
+                        background: #eff6ff;
+                        border-radius: 10px;
+                    ">
+                        <p style="color: #64748b;">Review Process</p>
+                        <h3 style="color: #1d4ed8; margin-top: 8px;">
+                            Applications
+                        </h3>
+                    </div>
+
+                    <div style="
+                        flex: 1;
+                        min-width: 180px;
+                        padding: 18px;
+                        background: #f0fdf4;
+                        border-radius: 10px;
+                    ">
+                        <p style="color: #64748b;">Recruitment</p>
+                        <h3 style="color: #15803d; margin-top: 8px;">
+                            Candidate Review
+                        </h3>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Applicants Container -->
+            <div style="margin-bottom: 20px;">
+
+                <h2>All Applicants</h2>
+
+                <p style="color: #64748b; margin-top: 8px;">
+                    Candidate details and application decisions
+                    will appear below.
+                </p>
+
+            </div>
+
+            <div id="applicantsContainer">
+
+                <div class="feature-card" style="text-align: center;">
+
+                    <div style="font-size: 42px; margin-bottom: 15px;">
+                        👥
+                    </div>
+
+                    <h3>Loading Applicants...</h3>
+
+                    <p style="color: #64748b; margin-top: 10px;">
+                        Please wait while candidate applications
+                        are being retrieved.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Recruiter Guide -->
+            <div style="
+                background: #eff6ff;
+                padding: 22px;
+                border-radius: 12px;
+                margin-top: 30px;
+            ">
+
+                <h3 style="color: #1e40af;">
+                    💡 Recruitment Guidelines
+                </h3>
+
+                <ul style="
+                    color: #475569;
+                    padding-left: 22px;
+                    margin-top: 12px;
+                    line-height: 1.9;
+                ">
+                    <li>Review candidate skills and qualifications.</li>
+                    <li>Consider the job requirements carefully.</li>
+                    <li>Use Shortlist for candidates selected for further review.</li>
+                    <li>Update application decisions accurately.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>AI TalentMatch</h3>
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="../js/applicants.js"></script>
+
+</body>
+</html>

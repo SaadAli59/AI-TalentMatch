@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Jobs | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="candidate.html">Dashboard</a>
+            <a href="profile.html">My Profile</a>
+            <a href="resume.html">My Resume</a>
+            <a href="aplication.html">Applications</a>
+            <a href="jobs.html" class="active">Browse Jobs</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Logout</a>
+        </div>
+
+    </header>
+
+
+    <!-- Main Jobs Section -->
+    <main class="section-padding">
+
+        <div class="section-heading">
+
+            <span>CAREER OPPORTUNITIES</span>
+
+            <h2>Find Your Next Opportunity</h2>
+
+            <p>
+                Explore available positions and discover jobs
+                that match your skills and career interests.
+            </p>
+
+        </div>
+
+
+        <!-- Search Section -->
+        <section class="dashboard-card"
+            style="max-width: 850px; margin: 0 auto 35px;">
+
+            <h2>Search Jobs</h2>
+
+            <p>
+                Search using a job title, organization name or location.
+            </p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Example: Python Developer, Islamabad..."
+                style="width: 100%; padding: 15px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px;"
+            >
+
+        </section>
+
+
+        <!-- Available Jobs -->
+        <section>
+
+            <div class="section-heading">
+
+                <h2>Available Opportunities</h2>
+
+                <p>
+                    Explore the latest job postings from recruiters.
+                </p>
+
+            </div>
+
+            <div id="jobsContainer" class="feature-grid">
+
+                <p>Loading available jobs...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <h3>AI TalentMatch</h3>
+
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="candidate.html">Dashboard</a>
+            <a href="profile.html">My Profile</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript Module -->
+    <script type="module" src="../js/jobs.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organization Profile | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="recruiter.html">Dashboard</a>
+            <a href="post-job.html">Post a Job</a>
+            <a href="applicants.html">Applicants</a>
+            <a href="company.html" class="active">Organization Profile</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-link">Logout</a>
+        </div>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="section-padding">
+
+        <div class="section-heading">
+            <span>RECRUITER PORTAL</span>
+            <h2>Organization Profile</h2>
+
+            <p>
+                Create and manage your organization profile.
+                Provide accurate information to help candidates
+                learn more about your organization.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+
+            <!-- Information Panel -->
+            <div class="feature-card">
+                <h3>Why Complete Your Profile?</h3>
+
+                <p>
+                    A complete organization profile helps candidates
+                    understand your company before applying for jobs.
+                </p>
+
+                <br>
+
+                <h3>Organization Details</h3>
+                <p>
+                    Add your organization name, type and location
+                    to introduce your organization.
+                </p>
+
+                <br>
+
+                <h3>Website and Description</h3>
+                <p>
+                    Share your website and a short description
+                    to provide candidates with more information.
+                </p>
+
+                <br>
+
+                <h3>Keep Information Updated</h3>
+                <p>
+                    You can update your organization details
+                    whenever your information changes.
+                </p>
+            </div>
+
+            <!-- Organization Form -->
+            <div class="feature-card">
+
+                <h3>Organization Information</h3>
+
+                <p>
+                    Complete the form and save your details.
+                </p>
+
+                <br>
+
+                <form id="organizationForm">
+
+                    <label for="organizationName">
+                        Organization Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="organizationName"
+                        placeholder="Enter organization name"
+                        required
+                        style="width: 100%; padding: 13px; margin: 10px 0 20px;"
+                    >
+
+                    <label for="organizationType">
+                        Organization Type
+                    </label>
+
+                    <select
+                        id="organizationType"
+                        required
+                        style="width: 100%; padding: 13px; margin: 10px 0 20px;"
+                    >
+                        <option value="">Select organization type</option>
+                        <option value="Company">Company</option>
+                        <option value="Startup">Startup</option>
+                        <option value="Educational Institution">Educational Institution</option>
+                        <option value="NGO">NGO</option>
+                        <option value="Government Organization">Government Organization</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="organizationLocation">
+                        Organization Location
+                    </label>
+
+                    <input
+                        type="text"
+                        id="organizationLocation"
+                        placeholder="e.g. Islamabad, Pakistan"
+                        style="width: 100%; padding: 13px; margin: 10px 0 20px;"
+                    >
+
+                    <label for="organizationWebsite">
+                        Organization Website
+                    </label>
+
+                    <input
+                        type="url"
+                        id="organizationWebsite"
+                        placeholder="https://example.com"
+                        style="width: 100%; padding: 13px; margin: 10px 0 20px;"
+                    >
+
+                    <label for="organizationDescription">
+                        About Organization
+                    </label>
+
+                    <textarea
+                        id="organizationDescription"
+                        rows="5"
+                        placeholder="Write a short description about your organization..."
+                        style="width: 100%; padding: 13px; margin: 10px 0 20px;"
+                    ></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Save Organization Profile
+                    </button>
+
+                    <p id="organizationMessage"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>AI TalentMatch</h3>
+
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="recruiter.html">Dashboard</a>
+            <a href="post-job.html">Post a Job</a>
+            <a href="applicants.html">Applicants</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="../js/company.js"></script>
+
+</body>
+</html>

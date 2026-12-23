@@ -1,0 +1,21 @@
+
+# Firebase private credentials
+backend/firebase-key.json
+
+# Environment variables
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor files
+.vscode/
+# Python environment files
+.env
+*.env
+
+# Build and temporary files
+.DS_Store

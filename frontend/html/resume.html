@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | AI TalentMatch</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            AI <span>TalentMatch</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="candidate.html">Dashboard</a>
+            <a href="profile.html">My Profile</a>
+            <a href="resume.html" class="active">My Resume</a>
+            <a href="aplication.html">Applications</a>
+            <a href="jobs.html">Browse Jobs</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-link">Logout</a>
+        </div>
+    </header>
+
+    <!-- Resume Section -->
+    <section class="section-padding">
+
+        <div class="section-heading">
+            <span>RESUME MANAGEMENT</span>
+            <h2>Manage Your Resume</h2>
+            <p>
+                Upload your resume and discover how well your skills
+                match available job opportunities.
+            </p>
+        </div>
+
+        <!-- Upload Card -->
+        <div class="feature-card" style="max-width: 750px; margin: auto;">
+
+            <div style="text-align: center; margin-bottom: 25px;">
+                <h2>Upload Your Resume</h2>
+                <p style="margin-top: 10px; color: #64748b;">
+                    Supported formats: PDF and DOCX
+                </p>
+            </div>
+
+            <div style="
+                border: 2px dashed #94a3b8;
+                border-radius: 12px;
+                padding: 35px 20px;
+                text-align: center;
+                background: #f8fafc;
+            ">
+
+                <div style="font-size: 42px; margin-bottom: 12px;">
+                    📄
+                </div>
+
+                <h3>Select Your Resume</h3>
+
+                <p style="margin: 10px 0 20px; color: #64748b;">
+                    Choose your resume from your computer.
+                </p>
+
+                <input
+                    type="file"
+                    id="resumeFile"
+                    accept=".pdf,.docx"
+                    style="
+                        width: 100%;
+                        max-width: 350px;
+                        padding: 12px;
+                        background: white;
+                        border: 1px solid #cbd5e1;
+                        border-radius: 8px;
+                    "
+                >
+
+            </div>
+
+            <div style="text-align: center; margin-top: 25px;">
+
+                <button id="uploadBtn" class="btn btn-primary">
+                    Upload and Analyze
+                </button>
+
+                <p id="uploadMessage" style="margin-top: 15px;"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Analysis Results -->
+        <div style="max-width: 850px; margin: 45px auto 0;">
+
+            <div class="section-heading">
+                <span>AI TALENT ANALYSIS</span>
+                <h2>Resume Analysis Results</h2>
+                <p>
+                    Review your detected skills and estimated job matches.
+                </p>
+            </div>
+
+            <div id="analysisResult" class="feature-card">
+
+                <div style="text-align: center; padding: 20px 10px;">
+
+                    <div style="font-size: 42px; margin-bottom: 15px;">
+                        📊
+                    </div>
+
+                    <h3>Your Analysis Will Appear Here</h3>
+
+                    <p style="color: #64748b; margin-top: 10px;">
+                        Upload your resume to view detected skills,
+                        missing skills, and estimated job matches.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Information -->
+        <div style="
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #eff6ff;
+            border-radius: 12px;
+        ">
+
+            <h3 style="color: #1e40af;">
+                💡 Improve Your Resume
+            </h3>
+
+            <p style="margin-top: 10px; color: #475569;">
+                Include relevant technical skills, education,
+                projects, and experience in your resume.
+                Matching results are estimates based on the skills
+                detected in your uploaded document.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>AI TalentMatch</h3>
+        <p>Smart Recruitment. Better Opportunities.</p>
+
+        <p class="copyright">
+            © 2026 AI TalentMatch. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="../js/resume.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate Dashboard | AI TalentMatch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/candidate-dashboard.css">
+</head>
+
+<body class="candidate-dashboard">
+
+<div class="cd-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="cd-sidebar">
+        <a href="index.html" class="cd-logo">
+            <span class="cd-logo-icon">T</span>
+            <span>Talent<span class="cd-logo-blue">Match</span></span>
+        </a>
+
+        <div class="cd-menu-label">WORKSPACE</div>
+
+        <nav class="cd-nav">
+            <a href="candidate.html" class="cd-nav-link active">
+                <span>⌂</span> Dashboard
+            </a>
+            <a href="jobs.html" class="cd-nav-link">
+                <span>⌕</span> Browse Jobs
+            </a>
+            <a href="resume.html" class="cd-nav-link">
+                <span>▤</span> My Resume
+            </a>
+            <a href="aplication.html" class="cd-nav-link">
+                <span>▣</span> My Applications
+            </a>
+            <a href="profile.html" class="cd-nav-link">
+                <span>◎</span> My Profile
+            </a>
+        </nav>
+
+        <div class="cd-sidebar-bottom">
+            <div class="cd-help-card">
+                <div class="cd-help-icon">✦</div>
+                <h3>Career growth starts here</h3>
+                <p>Keep your resume updated and discover new opportunities.</p>
+                <a href="resume.html">Improve your resume →</a>
+            </div>
+
+            <button id="logoutBtn" class="cd-logout">
+                <span>↪</span> Sign Out
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="cd-main">
+
+        <!-- TOP BAR -->
+        <header class="cd-topbar">
+            <div>
+                <div class="cd-breadcrumb">Workspace / Dashboard</div>
+                <div class="cd-topbar-title">Candidate Portal</div>
+            </div>
+
+            <div class="cd-topbar-right">
+                <div class="cd-user-avatar" id="userAvatar">C</div>
+                <div class="cd-user-info">
+                    <strong id="topUserName">Candidate</strong>
+                    <span>Job Seeker</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="cd-content">
+
+            <!-- WELCOME + MATCH SCORE -->
+            <section class="cd-welcome">
+                <div class="cd-welcome-text">
+                    <span class="cd-eyebrow">YOUR CAREER SPACE</span>
+
+                    <h1>Welcome, <strong id="candidateName">Candidate</strong></h1>
+
+                    <p>
+                        Find the right opportunity, track your applications
+                        and take the next step in your career.
+                    </p>
+
+                    <a href="jobs.html" class="cd-primary-btn">
+                        Explore Available Jobs <span>→</span>
+                    </a>
+                </div>
+
+                <!-- AI MATCH SCORE -->
+                <div class="cd-match-card">
+                    <span class="cd-match-label">YOUR AI MATCH SCORE</span>
+
+                    <div class="cd-match-circle">
+                        <div class="cd-match-inner">
+                            <strong id="overallMatchScore">—</strong>
+                            <span id="matchScoreUnit">MATCH</span>
+                        </div>
+                    </div>
+
+                    <p>Average score across your analyzed applications</p>
+                </div>
+            </section>
+
+            <!-- MAIN STATS -->
+            <section class="cd-stats-grid">
+
+                <article class="cd-stat-card">
+                    <div class="cd-stat-top">
+                        <span class="cd-stat-label">Available Jobs</span>
+                        <div class="cd-stat-icon purple">⌕</div>
+                    </div>
+                    <h2 id="totalJobs">0</h2>
+                    <p>Open opportunities</p>
+                    <a href="jobs.html">Explore jobs →</a>
+                </article>
+
+                <article class="cd-stat-card">
+                    <div class="cd-stat-top">
+                        <span class="cd-stat-label">My Applications</span>
+                        <div class="cd-stat-icon blue">▤</div>
+                    </div>
+                    <h2 id="totalApplications">0</h2>
+                    <p>Applications submitted</p>
+                    <a href="aplication.html">View applications →</a>
+                </article>
+
+                <article class="cd-stat-card">
+                    <div class="cd-stat-top">
+                        <span class="cd-stat-label">Shortlisted</span>
+                        <div class="cd-stat-icon green">✓</div>
+                    </div>
+                    <h2 id="shortlistedCount">0</h2>
+                    <p>Applications shortlisted</p>
+                    <a href="aplication.html">Check status →</a>
+                </article>
+
+            </section>
+
+            <!-- AI INSIGHTS -->
+            <section class="cd-ai-banner">
+                <div class="cd-ai-symbol">✦</div>
+
+                <div class="cd-ai-text">
+                    <span>AI POWERED CAREER INSIGHTS</span>
+                    <h2>Make your next career move smarter.</h2>
+                    <p>
+                        Analyze your resume, discover your skills and
+                        see how well you match available jobs.
+                    </p>
+                </div>
+
+                <a href="resume.html" class="cd-ai-button">
+                    Analyze My Resume →
+                </a>
+            </section>
+
+            <!-- JOBS AND APPLICATIONS -->
+            <div class="cd-two-columns">
+
+                <section class="cd-panel">
+                    <div class="cd-panel-heading">
+                        <div>
+                            <span class="cd-eyebrow">NEW OPPORTUNITIES</span>
+                            <h2>Available Jobs</h2>
+                        </div>
+                        <a href="jobs.html" class="cd-view-link">View all →</a>
+                    </div>
+
+                    <div id="jobList" class="cd-list">
+                        <p class="cd-loading">Loading available jobs...</p>
+                    </div>
+                </section>
+
+                <section class="cd-panel">
+                    <div class="cd-panel-heading">
+                        <div>
+                            <span class="cd-eyebrow">APPLICATION TRACKER</span>
+                            <h2>Recent Applications</h2>
+                        </div>
+                        <a href="aplication.html" class="cd-view-link">View all →</a>
+                    </div>
+
+                    <div id="applicationList" class="cd-list">
+                        <p class="cd-loading">Loading applications...</p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- QUICK ACTIONS -->
+            <section class="cd-quick-section">
+                <div class="cd-section-heading">
+                    <div>
+                        <span class="cd-eyebrow">KEEP MOVING FORWARD</span>
+                        <h2>Quick Actions</h2>
+                    </div>
+                </div>
+
+                <div class="cd-quick-grid">
+
+                    <a href="resume.html" class="cd-quick-card">
+                        <span class="cd-quick-icon">▤</span>
+                        <div>
+                            <h3>Analyze Resume</h3>
+                            <p>Discover your skills with AI.</p>
+                        </div>
+                        <span class="cd-arrow">→</span>
+                    </a>
+
+                    <a href="jobs.html" class="cd-quick-card">
+                        <span class="cd-quick-icon">⌕</span>
+                        <div>
+                            <h3>Find Opportunities</h3>
+                            <p>Explore available positions.</p>
+                        </div>
+                        <span class="cd-arrow">→</span>
+                    </a>
+
+                    <a href="profile.html" class="cd-quick-card">
+                        <span class="cd-quick-icon">◎</span>
+                        <div>
+                            <h3>Update Profile</h3>
+                            <p>Keep your information updated.</p>
+                        </div>
+                        <span class="cd-arrow">→</span>
+                    </a>
+
+                </div>
+            </section>
+
+            <footer class="cd-footer">
+                <span>© 2026 AI TalentMatch. All rights reserved.</span>
+                <span>Smart Recruitment. Better Career Opportunities.</span>
+            </footer>
+
+        </div>
+    </main>
+</div>
+
+<script type="module" src="../js/candidate.js"></script>
+
+</body>
+</html>
