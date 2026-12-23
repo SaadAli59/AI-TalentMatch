@@ -16,20 +16,24 @@ from skill_extractor import extract_skills
 from gemini_analyzer import analyze_resume, analyze_general_resume
 
 
-# =========================================
-# 1. FIREBASE CONNECTION
-# =========================================
+import os
+from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
-KEY_PATH = BASE_DIR / "firebase-key.json"
 
-if not KEY_PATH.exists():
+# Local Firebase key or Render Secret File
+KEY_PATH = os.getenv(
+    "FIREBASE_KEY_PATH",
+    str(BASE_DIR / "firebase-key.json")
+)
+
+if not os.path.exists(KEY_PATH):
     raise FileNotFoundError(
-        "firebase-key.json not found inside backend folder."
+        f"Firebase key not found: {KEY_PATH}"
     )
 
 if not firebase_admin._apps:
-    credential = credentials.Certificate(str(KEY_PATH))
+    credential = credentials.Certificate(KEY_PATH)
     firebase_admin.initialize_app(credential)
 
 db = firestore.client()
@@ -39,21 +43,6 @@ jobs_ref = db.collection("jobs")
 resumes_ref = db.collection("resumes")
 applications_ref = db.collection("applications")
 pending_ref = db.collection("pending_analyses")
-
-
-# =========================================
-# 2. FASTAPI APPLICATION
-# =========================================
-
-app = FastAPI(title="AI TalentMatch API")
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"]
-)
-
 
 # =========================================
 # 3. PASSWORD SECURITY
