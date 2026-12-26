@@ -296,3 +296,59 @@ body:not([class]) .cta{max-width:1150px;margin:36px auto;padding:44px 24px;text-
 body:not([class]) .cta p{margin:8px 0 20px}
 body:not([class]) .footer{background:#070b18;border-top:1px solid #27315a}
 @media(max-width:600px){body:not([class]) .navbar{position:static;justify-content:center}body:not([class]) .nav-links{justify-content:center}body:not([class]) .section-padding{padding:32px 16px}}
+
+/* APPLICATION STATUS BADGES */
+
+.application-card {
+    border: 1px solid #29385e;
+    border-radius: 18px;
+    padding: 25px;
+    background: linear-gradient(145deg, #172342, #101a33);
+}
+
+.application-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+    padding: 16px;
+    border: 1px solid #29385e;
+    border-radius: 13px;
+    background: #0b142b;
+}
+
+.application-status span {
+    color: #aab5d2;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.status-badge {
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: capitalize;
+}
+
+.status-badge.accepted,
+.status-badge.shortlisted {
+    color: #5eead4;
+    background: #103b36;
+    border: 1px solid #247d6e;
+}
+
+.status-badge.pending {
+    color: #ffd477;
+    background: #40321a;
+    border: 1px solid #80602a;
+}
+
+.status-badge.rejected {
+    color: #ff8799;
+    background: #421e30;
+    border: 1px solid #873c55;
+}
