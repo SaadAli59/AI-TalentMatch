@@ -9,7 +9,6 @@ const API_URL = "http://127.0.0.1:8000";
 
 const container = document.getElementById("applicationsContainer");
 
-// Check logged-in candidate
 onAuthStateChanged(auth, function(user) {
 
     if (!user) {
@@ -23,10 +22,8 @@ onAuthStateChanged(auth, function(user) {
     }
 
     loadApplications(user.email);
-
 });
 
-// Load applications
 async function loadApplications(email) {
 
     container.textContent = "Loading your applications...";
@@ -42,11 +39,9 @@ async function loadApplications(email) {
         const applications = await response.json();
 
         const myApplications = applications.filter(function(app) {
-
             return app.candidate_email &&
                 app.candidate_email.trim().toLowerCase() ===
                 email.trim().toLowerCase();
-
         });
 
         container.innerHTML = "";
@@ -56,19 +51,16 @@ async function loadApplications(email) {
             return;
         }
 
-        // Display candidate applications
         myApplications.forEach(function(app) {
 
             const card = document.createElement("div");
-            card.className = "feature-card";
-            card.style.marginBottom = "20px";
+            card.className = "feature-card application-card";
 
             const title = document.createElement("h3");
             title.textContent = app.job_title;
 
             const organization = document.createElement("p");
-            organization.textContent =
-                "Organization: " + app.company;
+            organization.textContent = "Organization: " + app.company;
 
             const filename = document.createElement("p");
             filename.textContent =
@@ -105,9 +97,22 @@ async function loadApplications(email) {
                 "Analysis Source: " +
                 (app.analysis_source || "Not available");
 
-            const status = document.createElement("p");
-            status.textContent =
-                "Application Status: " + app.status;
+            // Highlight application status
+            const status = document.createElement("div");
+            status.className = "application-status";
+
+            const statusLabel = document.createElement("span");
+            statusLabel.textContent = "APPLICATION STATUS";
+
+            const statusBadge = document.createElement("strong");
+
+            const currentStatus = (app.status || "Pending").toLowerCase();
+
+            statusBadge.textContent = app.status || "Pending";
+            statusBadge.className =
+                "status-badge " + currentStatus.replace(/\s+/g, "-");
+
+            status.append(statusLabel, statusBadge);
 
             card.append(
                 title,
@@ -124,7 +129,6 @@ async function loadApplications(email) {
             );
 
             container.appendChild(card);
-
         });
 
     } catch (error) {
@@ -133,7 +137,5 @@ async function loadApplications(email) {
 
         container.textContent =
             "Could not load applications. Please check your backend connection.";
-
     }
-
 }

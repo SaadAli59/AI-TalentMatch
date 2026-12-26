@@ -1,16 +1,21 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Resume | AI TalentMatch</title>
-    <link rel="stylesheet" href="../css/styles.css">
+
+    <title>AI Resume Analysis | AI TalentMatch</title>
+
+    <link rel="stylesheet" href="../css/resume.css">
 </head>
+
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVBAR -->
     <header class="navbar">
+
         <a href="index.html" class="logo">
             AI <span>TalentMatch</span>
         </a>
@@ -23,146 +28,227 @@
             <a href="jobs.html">Browse Jobs</a>
         </nav>
 
-        <div class="nav-buttons">
-            <a href="login.html" class="login-link">Logout</a>
-        </div>
+        <a href="login.html" class="logout-btn">Logout</a>
+
     </header>
 
-    <!-- Resume Section -->
-    <section class="section-padding">
 
-        <div class="section-heading">
-            <span>RESUME MANAGEMENT</span>
-            <h2>Manage Your Resume</h2>
-            <p>
-                Upload your resume and discover how well your skills
-                match available job opportunities.
-            </p>
-        </div>
+    <!-- MAIN CONTENT -->
+    <main class="main-container">
 
-        <!-- Upload Card -->
-        <div class="feature-card" style="max-width: 750px; margin: auto;">
+        <!-- PAGE HEADING -->
+        <section class="page-heading">
 
-            <div style="text-align: center; margin-bottom: 25px;">
-                <h2>Upload Your Resume</h2>
-                <p style="margin-top: 10px; color: #64748b;">
-                    Supported formats: PDF and DOCX
+            <div>
+                <span class="eyebrow">AI POWERED RESUME CENTER</span>
+
+                <h1>Resume <span>Intelligence</span></h1>
+
+                <p>
+                    Discover your professional strengths, identify improvement
+                    areas and understand how your resume matches job opportunities.
                 </p>
             </div>
 
-            <div style="
-                border: 2px dashed #94a3b8;
-                border-radius: 12px;
-                padding: 35px 20px;
-                text-align: center;
-                background: #f8fafc;
-            ">
+            <div class="heading-icon">
+                <span>✦</span>
+            </div>
 
-                <div style="font-size: 42px; margin-bottom: 12px;">
-                    📄
+        </section>
+
+
+        <!-- UPLOAD SECTION -->
+        <section class="upload-section">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-label">01 / RESUME UPLOAD</span>
+                    <h2>Upload Your Resume</h2>
+                    <p>Start with your latest professional resume.</p>
                 </div>
 
-                <h3>Select Your Resume</h3>
+                <span class="status-tag">PDF / DOCX</span>
+            </div>
 
-                <p style="margin: 10px 0 20px; color: #64748b;">
-                    Choose your resume from your computer.
-                </p>
+
+            <div class="upload-box" id="uploadBox">
+
+                <div class="upload-icon">↑</div>
+
+                <h3>Drop your resume here</h3>
+
+                <p>Choose a PDF or DOCX file from your computer.</p>
 
                 <input
                     type="file"
                     id="resumeFile"
                     accept=".pdf,.docx"
-                    style="
-                        width: 100%;
-                        max-width: 350px;
-                        padding: 12px;
-                        background: white;
-                        border: 1px solid #cbd5e1;
-                        border-radius: 8px;
-                    "
+                    hidden
                 >
 
-            </div>
-
-            <div style="text-align: center; margin-top: 25px;">
-
-                <button id="uploadBtn" class="btn btn-primary">
-                    Upload and Analyze
+                <button
+                    type="button"
+                    class="browse-btn"
+                    id="browseBtn"
+                >
+                    Browse Resume
                 </button>
 
-                <p id="uploadMessage" style="margin-top: 15px;"></p>
+                <div class="selected-file" id="selectedFile">
+                    No file selected
+                </div>
+
+                <small>Maximum file size: 5 MB</small>
 
             </div>
 
-        </div>
 
-        <!-- Analysis Results -->
-        <div style="max-width: 850px; margin: 45px auto 0;">
+            <div class="upload-actions">
 
-            <div class="section-heading">
-                <span>AI TALENT ANALYSIS</span>
-                <h2>Resume Analysis Results</h2>
+                <button
+                    type="button"
+                    id="uploadBtn"
+                    class="primary-btn"
+                >
+                    <span>✦</span> Generate General AI Analysis
+                </button>
+
+                <p id="uploadMessage" class="upload-message"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- GENERAL ANALYSIS -->
+        <section class="analysis-section" id="analysisResult">
+
+            <div class="empty-state">
+
+                <div class="empty-icon">✧</div>
+
+                <h2>Your AI Analysis Awaits</h2>
+
                 <p>
-                    Review your detected skills and estimated job matches.
+                    Upload your resume to receive a detailed professional
+                    assessment powered by Gemini AI.
                 </p>
+
             </div>
 
-            <div id="analysisResult" class="feature-card">
+        </section>
 
-                <div style="text-align: center; padding: 20px 10px;">
 
-                    <div style="font-size: 42px; margin-bottom: 15px;">
-                        📊
+        <!-- JOB SPECIFIC ANALYSIS -->
+        <section class="job-analysis-section">
+
+            <div class="section-title">
+
+                <div>
+                    <span class="section-label">02 / JOB COMPATIBILITY</span>
+                    <h2>Analyze Resume for a Job</h2>
+                    <p>
+                        Select a job to discover how well your resume
+                        matches its requirements.
+                    </p>
+                </div>
+
+                <span class="status-tag">JOB SPECIFIC AI</span>
+
+            </div>
+
+
+            <div class="job-analysis-card">
+
+                <div class="job-select-area">
+
+                    <label for="jobSelect">Select a Job Position</label>
+
+                    <select id="jobSelect">
+                        <option value="">Loading available jobs...</option>
+                    </select>
+
+                </div>
+
+
+                <div class="job-file-info">
+                    <span class="job-file-icon">📄</span>
+
+                    <div>
+                        <strong>Selected Resume</strong>
+                        <p id="jobResumeName">
+                            Upload a resume above first.
+                        </p>
                     </div>
+                </div>
 
-                    <h3>Your Analysis Will Appear Here</h3>
 
-                    <p style="color: #64748b; margin-top: 10px;">
-                        Upload your resume to view detected skills,
-                        missing skills, and estimated job matches.
+                <button
+                    type="button"
+                    id="jobAnalyzeBtn"
+                    class="primary-btn"
+                >
+                    ✦ Analyze Resume for Selected Job
+                </button>
+
+                <p id="jobMessage" class="upload-message"></p>
+
+            </div>
+
+
+            <div id="jobAnalysisResult">
+
+                <div class="empty-state small-empty">
+
+                    <div class="empty-icon">◎</div>
+
+                    <h3>Job Match Analysis</h3>
+
+                    <p>
+                        Select a position and analyze your resume
+                        to see your job compatibility report.
                     </p>
 
                 </div>
 
             </div>
 
-        </div>
+        </section>
 
-        <!-- Information -->
-        <div style="
-            max-width: 850px;
-            margin: 30px auto;
-            padding: 20px;
-            background: #eff6ff;
-            border-radius: 12px;
-        ">
 
-            <h3 style="color: #1e40af;">
-                💡 Improve Your Resume
-            </h3>
+        <!-- INFORMATION -->
+        <section class="tips-section">
 
-            <p style="margin-top: 10px; color: #475569;">
-                Include relevant technical skills, education,
-                projects, and experience in your resume.
-                Matching results are estimates based on the skills
-                detected in your uploaded document.
-            </p>
+            <div class="tips-icon">✦</div>
 
-        </div>
+            <div>
+                <h3>Make Your Resume Stronger</h3>
 
-    </section>
+                <p>
+                    A strong resume clearly presents your education,
+                    skills, projects and relevant experience. Use AI
+                    recommendations to improve clarity and job relevance.
+                </p>
+            </div>
 
-    <!-- Footer -->
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
     <footer class="footer">
-        <h3>AI TalentMatch</h3>
-        <p>Smart Recruitment. Better Opportunities.</p>
 
-        <p class="copyright">
-            © 2026 AI TalentMatch. All rights reserved.
+        <p>
+            © 2026 AI TalentMatch.
+            Smart Recruitment powered by Artificial Intelligence.
         </p>
+
     </footer>
+
 
     <script src="../js/resume.js"></script>
 
 </body>
+
 </html>

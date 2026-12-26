@@ -279,7 +279,6 @@ def create_job(data: JobData):
 
 @app.get("/jobs")
 def get_jobs():
-
     return get_all_documents(jobs_ref)
 
 
@@ -309,7 +308,20 @@ async def upload_resume(file: UploadFile = File(...)):
             "id": resume_id,
             "filename": file.filename,
             "skills": candidate_skills,
+
             "summary": analysis["summary"],
+            "professional_summary": analysis["professional_summary"],
+
+            "education_analysis": analysis["education_analysis"],
+            "experience_analysis": analysis["experience_analysis"],
+            "skills_analysis": analysis["skills_analysis"],
+
+            "skills_categories": analysis["skills_categories"],
+            "strengths": analysis["strengths"],
+            "improvement_areas": analysis["improvement_areas"],
+            "recommendations": analysis["recommendations"],
+            "career_summary": analysis["career_summary"],
+
             "analysis_source": analysis["analysis_source"]
         }
 
@@ -320,7 +332,20 @@ async def upload_resume(file: UploadFile = File(...)):
             "resume_id": resume_id,
             "filename": file.filename,
             "detected_skills": candidate_skills,
+
             "summary": analysis["summary"],
+            "professional_summary": analysis["professional_summary"],
+
+            "education_analysis": analysis["education_analysis"],
+            "experience_analysis": analysis["experience_analysis"],
+            "skills_analysis": analysis["skills_analysis"],
+
+            "skills_categories": analysis["skills_categories"],
+            "strengths": analysis["strengths"],
+            "improvement_areas": analysis["improvement_areas"],
+            "recommendations": analysis["recommendations"],
+            "career_summary": analysis["career_summary"],
+
             "analysis_source": analysis["analysis_source"]
         }
 
@@ -367,7 +392,8 @@ async def analyze_job_match(
             candidate_skills,
             required_skills,
             job["title"],
-            job["description"]
+            job["description"],
+            resume_text
         )
 
         analysis_id = str(uuid4())
@@ -387,10 +413,29 @@ async def analyze_job_match(
             "filename": file.filename,
             "detected_skills": candidate_skills,
             "job_title": job["title"],
+
             "match_percentage": analysis["match_percentage"],
             "matched_skills": analysis["matched_skills"],
             "missing_skills": analysis["missing_skills"],
+
             "summary": analysis["summary"],
+            "job_summary": analysis["job_summary"],
+            "relevant_experience": analysis["relevant_experience"],
+            "strengths_for_job": analysis["strengths_for_job"],
+
+            "missing_skills_explanation": analysis[
+                "missing_skills_explanation"
+            ],
+
+            "improvement_suggestions": analysis[
+                "improvement_suggestions"
+            ],
+
+            "learning_areas": analysis["learning_areas"],
+            "resume_recommendations": analysis[
+                "resume_recommendations"
+            ],
+
             "analysis_source": analysis["analysis_source"]
         }
 
@@ -471,13 +516,35 @@ def apply_job(job_id: str, data: ApplyData):
         "job_title": job["title"],
         "company": job["company"],
         "status": "Pending",
+
         "resume_filename": pending["filename"],
         "detected_skills": pending["skills"],
+
         "match_percentage": analysis["match_percentage"],
         "matched_skills": analysis["matched_skills"],
         "missing_skills": analysis["missing_skills"],
+
         "ai_summary": analysis["summary"],
-        "analysis_source": analysis["analysis_source"]
+        "analysis_source": analysis["analysis_source"],
+
+        # Detailed job-specific analysis
+        "job_summary": analysis.get("job_summary", ""),
+        "relevant_experience": analysis.get("relevant_experience", ""),
+        "strengths_for_job": analysis.get("strengths_for_job", []),
+
+        "missing_skills_explanation": analysis.get(
+            "missing_skills_explanation", ""
+        ),
+
+        "improvement_suggestions": analysis.get(
+            "improvement_suggestions", []
+        ),
+
+        "learning_areas": analysis.get("learning_areas", []),
+
+        "resume_recommendations": analysis.get(
+            "resume_recommendations", []
+        )
     }
 
     applications_ref.document(application_id).set(application)
@@ -496,7 +563,6 @@ def apply_job(job_id: str, data: ApplyData):
 
 @app.get("/applications")
 def get_applications():
-
     return get_all_documents(applications_ref)
 
 
